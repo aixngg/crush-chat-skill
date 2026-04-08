@@ -2,6 +2,12 @@
 
 不教你跪舔，只教你把喜欢说出口。
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![English](https://img.shields.io/badge/README-English-blue.svg)](README_EN.md)
+[![Codex](https://img.shields.io/badge/Codex-Supported-black.svg)](README.md#安装)
+[![Claude%20Code](https://img.shields.io/badge/Claude%20Code-Supported-orange.svg)](README.md#安装)
+[![OpenClaw](https://img.shields.io/badge/OpenClaw-Supported-6f42c1.svg)](README.md#安装)
+
 [English](README_EN.md)
 
 一个带骚气包装的聊天陪练 skill，帮你先看信号、再定策略、最后给回复；可以舔，但不卑微。
@@ -116,3 +122,29 @@ openclaw skills install github:aixngg/crush-chat-skill
 - 不教编造身份、资源或经历
 
 这个 skill 帮你表达喜欢，不帮你丢掉体面。
+
+## 项目结构
+
+当前 GitHub 首发版保持轻量，只保留真正需要安装和理解 skill 的文件：
+
+```text
+crush-chat-skill/
+├── README.md
+├── README_EN.md
+├── SKILL.md
+├── LICENSE
+├── .gitignore
+└── references/
+    ├── scenes.md
+    ├── styles.md
+    ├── decision-logic.md
+    ├── safety.md
+    ├── output-contract.md
+    └── examples.md
+```
+
+- `SKILL.md`：skill 入口，定义整体行为、模式和边界
+- `references/`：场景、风格、决策逻辑、输出格式和样例库
+- `README.md` / `README_EN.md`：安装说明、使用方式和公开展示页
+
+MIT License © aixngg

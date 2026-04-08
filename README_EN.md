@@ -2,6 +2,12 @@
 
 Say what you feel without losing your dignity.
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Chinese](https://img.shields.io/badge/README-%E4%B8%AD%E6%96%87-blue.svg)](README.md)
+[![Codex](https://img.shields.io/badge/Codex-Supported-black.svg)](README_EN.md#installation)
+[![Claude%20Code](https://img.shields.io/badge/Claude%20Code-Supported-orange.svg)](README_EN.md#installation)
+[![OpenClaw](https://img.shields.io/badge/OpenClaw-Supported-6f42c1.svg)](README_EN.md#installation)
+
 [Chinese](README.md)
 
 A playful chat coaching skill for people who want to flirt, reply, and move things forward without sounding needy.
@@ -94,3 +100,29 @@ Include the most recent few turns in the screenshot, and do not send only the la
 - No fake identity, fake resources, or fake personal history
 
 This skill helps you express interest, not throw away your dignity.
+
+## Project Structure
+
+The public GitHub release stays intentionally lightweight and includes only the files needed to install and understand the skill:
+
+```text
+crush-chat-skill/
+├── README.md
+├── README_EN.md
+├── SKILL.md
+├── LICENSE
+├── .gitignore
+└── references/
+    ├── scenes.md
+    ├── styles.md
+    ├── decision-logic.md
+    ├── safety.md
+    ├── output-contract.md
+    └── examples.md
+```
+
+- `SKILL.md`: the entry point that defines the core behavior, modes, and boundaries
+- `references/`: scenes, styles, decision logic, output contract, and example library
+- `README.md` / `README_EN.md`: installation, usage, and the public landing page
+
+MIT License © aixngg
