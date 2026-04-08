@@ -147,4 +147,17 @@ crush-chat-skill/
 - `references/`：场景、风格、决策逻辑、输出格式和样例库
 - `README.md` / `README_EN.md`：安装说明、使用方式和公开展示页
 
-MIT License © aixngg
+---
+
+## 注意事项
+
+- 输入质量决定输出质量：真实聊天记录或带上下文的聊天截图，优先于只写一句主观描述
+- 截图尽量包含最近几轮对话，不要只截最后一句，不然很容易误判气氛
+- 这个 skill 默认遵循“可以舔，但不卑微”，低意愿场景会优先建议体面收缩
+- 本项目用于帮助表达喜欢和理解聊天信号，不用于骚扰、操控或情绪绑架
+
+---
+
+<p align="center">
+  MIT License © <a href="https://github.com/aixngg">aixngg</a>
+</p>

@@ -125,4 +125,17 @@ crush-chat-skill/
 - `references/`: scenes, styles, decision logic, output contract, and example library
 - `README.md` / `README_EN.md`: installation, usage, and the public landing page
 
-MIT License © aixngg
+---
+
+## Notes
+
+- Input quality determines output quality: real chat logs or screenshots with context are better than a short manual summary
+- Include the most recent few turns in screenshots, not just the final line, or the situation can be misread
+- This skill follows the rule "show interest without losing dignity" and will prefer a graceful retreat in low-interest situations
+- This project is for expressing interest and reading signals, not for harassment, manipulation, or guilt-tripping
+
+---
+
+<p align="center">
+  MIT License © <a href="https://github.com/aixngg">aixngg</a>
+</p>
